@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber's Den — барбершоп в вашем городе</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="logo">Barber's Den</div>
+        <button class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav" id="nav">
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#masters">Мастера</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+        <button class="btn-book">Записаться</button>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="hero__label">
+            PREMIUM MEN'S BARBERSHOP
+        </div>
+        <h1>
+            BARBER'S DEN
+        </h1>
+    
+        <p>
+            БОЛЬШЕ ЧЕМ ПРОСТО МУЖСКИЕ СТРИЖКИ.<br>
+            СТИЛЬ, ХАРАКТЕР, И УВЕРЕННОСТЬ В СЕБЕ.
+        </p>
+    
+        <button class="btn-book">
+            Записаться
+        </button>
+    
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="about__inner">
+            <div class="about__content">
+                <p class="about__label">О Barber's Den</p>
+                <h2 class="about__title">Создаем стиль, который говорит за вас</h2>
+                <div class="about__text">
+                    <p>Barber's Den — это пространство, где классические традиции барберинга встречаются с современной эстетикой. Мы создали атмосферу, в которой каждый гость чувствует себя особенным с первой минуты.</p>
+                    <p>Наши мастера — профессионалы с многолетним опытом, которые знают, как подчеркнуть ваш характер и индивидуальность. Мы работаем только с премиальной косметикой и инструментами ведущих мировых брендов.</p>
+                    <p>Каждый визит — это не просто стрижка, а полноценный ритуал ухода, после которого вы выходите обновлённым и уверенным в себе.</p>
+                </div>
+                <ul class="about__benefits">
+                    <li>Опытные барберы</li>
+                    <li>Премиальная косметика</li>
+                    <li>Индивидуальный подход</li>
+                    <li>Уютная атмосфера</li>
+                </ul>
+            </div>
+            <div class="about__visual">
+                <div class="about__decor"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <h2>Услуги и цены</h2>
+        <div class="services__grid">
+            <article class="service-card">
+                <h3 class="service-card__title">Мужская стрижка</h3>
+                <p class="service-card__desc">Классическая или современная стрижка с учётом формы лица и ваших пожеланий. Точная работа машинкой и ножницами.</p>
+                <p class="service-card__time">~ 45 мин</p>
+                <p class="service-card__price">1500 ₽</p>
+                <button class="service-card__btn">Записаться</button>
+            </article>
+            <article class="service-card">
+                <h3 class="service-card__title">Стрижка + борода</h3>
+                <p class="service-card__desc">Комплексный уход: стрижка и оформление бороды в едином стиле. Контур, укладка и финальный уход за кожей.</p>
+                <p class="service-card__time">~ 60 мин</p>
+                <p class="service-card__price">2200 ₽</p>
+                <button class="service-card__btn">Записаться</button>
+            </article>
+            <article class="service-card">
+                <h3 class="service-card__title">Премиальный уход</h3>
+                <p class="service-card__desc">Полный ритуал: стрижка, борода, горячее полотенце, скраб и увлажнение. Максимальное расслабление и безупречный результат.</p>
+                <p class="service-card__time">~ 90 мин</p>
+                <p class="service-card__price">3000 ₽</p>
+                <button class="service-card__btn">Записаться</button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Мастера -->
+    <section id="masters" class="masters">
+        <h2>Наши мастера</h2>
+        <div class="masters__grid">
+            <article class="master-card">
+                <div class="master-card__photo master-card__photo--alex"></div>
+                <div class="master-card__body">
+                    <p class="master-card__field"><span class="master-card__label">Имя:</span> Александр</p>
+                    <p class="master-card__field"><span class="master-card__label">Должность:</span> Senior Barber</p>
+                    <p class="master-card__field"><span class="master-card__label">Опыт:</span> 8 лет</p>
+                    <p class="master-card__desc">Эксперт по классическим и современным мужским стрижкам.</p>
+                    <button class="master-card__btn">Записаться</button>
+                </div>
+            </article>
+            <article class="master-card">
+                <div class="master-card__photo master-card__photo--dmitry"></div>
+                <div class="master-card__body">
+                    <p class="master-card__field"><span class="master-card__label">Имя:</span> Дмитрий</p>
+                    <p class="master-card__field"><span class="master-card__label">Должность:</span> Beard Specialist</p>
+                    <p class="master-card__field"><span class="master-card__label">Опыт:</span> 6 лет</p>
+                    <p class="master-card__desc">Мастер оформления бороды и точной контурной стрижки.</p>
+                    <button class="master-card__btn">Записаться</button>
+                </div>
+            </article>
+            <article class="master-card">
+                <div class="master-card__photo master-card__photo--max"></div>
+                <div class="master-card__body">
+                    <p class="master-card__field"><span class="master-card__label">Имя:</span> Максим</p>
+                    <p class="master-card__field"><span class="master-card__label">Должность:</span> Top Barber</p>
+                    <p class="master-card__field"><span class="master-card__label">Опыт:</span> 10 лет</p>
+                    <p class="master-card__desc">Специалист премиального ухода и авторских стрижек.</p>
+                    <button class="master-card__btn">Записаться</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery">
+        <h2>Наши работы</h2>
+        <div class="gallery__grid">
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--1"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Mod cut</span>
+                </div>
+            </figure>
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--2"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Caesar</span>
+                </div>
+            </figure>
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--3"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Mullet</span>
+                </div>
+            </figure>
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--4"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Flow</span>
+                </div>
+            </figure>
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--5"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Low Fade</span>
+                </div>
+            </figure>
+            <figure class="gallery__item">
+                <div class="gallery__placeholder gallery__placeholder--6"></div>
+                <div class="gallery__overlay">
+                    <span class="gallery__caption">Crop</span>
+                </div>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+        <h2>Контакты</h2>
+        <div class="contacts__inner">
+            <div class="contacts__info">
+                <ul class="contacts__list">
+                    <li class="contacts__item">
+                        <span class="contacts__label">Адрес</span>
+                        <span class="contacts__value">г. Москва, ул. Примерная, 12</span>
+                    </li>
+                    <li class="contacts__item">
+                        <span class="contacts__label">Телефон</span>
+                        <a href="tel:+79991234567" class="contacts__value contacts__link">+7 (999) 123-45-67</a>
+                    </li>
+                    <li class="contacts__item">
+                        <span class="contacts__label">Telegram</span>
+                        <a href="https://t.me/barbersden" class="contacts__value contacts__link">@barbersden</a>
+                    </li>
+                    <li class="contacts__item">
+                        <span class="contacts__label">WhatsApp</span>
+                        <a href="https://wa.me/79991234567" class="contacts__value contacts__link">+7 (999) 123-45-67</a>
+                    </li>
+                    <li class="contacts__item">
+                        <span class="contacts__label">Время работы</span>
+                        <span class="contacts__value">Пн — Вс: 10:00 — 22:00</span>
+                    </li>
+                </ul>
+                <a href="#" class="contacts__route">Построить маршрут</a>
+            </div>
+            <div class="contacts__map">
+                <div class="contacts__map-placeholder">
+                    <span class="contacts__map-label">Карта</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <p>&copy; 2026 Barber's Den. Все права защищены.</p>
+    </footer>
+
+   
+<!-- Модальное окно записи -->
+<div class="modal" id="modal">
+    <div class="modal__content">
+        <button class="modal__close" id="modalClose">&times;</button>
+        <h3 class="modal__title">Записаться на стрижку</h3>
+        <form class="modal__form" id="bookingForm">
+            <label class="modal__label">
+                Имя
+                <input type="text" class="modal__input" required>
+            </label>
+            <label class="modal__label">
+                Телефон
+                <input type="tel" class="modal__input" required>
+            </label>
+            <label class="modal__label">
+                Услуга
+                <select class="modal__input">
+                    <option>Мужская стрижка</option>
+                    <option>Стрижка + борода</option>
+                    <option>Премиальный уход</option>
+                </select>
+            </label>
+            <button type="submit" class="modal__submit">Отправить</button>
+        </form>
+    </div>
+</div> <script src="js/script.js"></script>
+</body>
+</html>
